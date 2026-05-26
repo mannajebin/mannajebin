@@ -19,8 +19,8 @@
 <br/>
 
 <!-- Profile Views Counter -->
-![Profile Views](https://komarev.com/ghpvc/?username=mannajebinm&label=Profile%20Views&color=A855F7&style=flat-square)
-![Followers](https://img.shields.io/github/followers/mannajebinm?label=Followers&style=flat-square&color=A855F7)
+![Profile Views](https://komarev.com/ghpvc/?username=mannajebin&label=Profile%20Views&color=A855F7&style=flat-square)
+![Followers](https://img.shields.io/github/followers/mannajebin?label=Followers&style=flat-square&color=A855F7)
 
 </div>
 
@@ -90,14 +90,14 @@ mantra: "Design is not just what it looks like — it's how it works."
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=mannajebinm&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=A855F7&text_color=ffffff"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mannajebinm&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=ffffff"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=mannajebin&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=A855F7&text_color=ffffff"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mannajebin&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=ffffff"/>
 
 </div>
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=mannajebinm&theme=tokyonight&hide_border=true&background=0D1117&stroke=A855F7&ring=A855F7&fire=FF6B6B&currStreakLabel=A855F7)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=mannajebin&theme=tokyonight&hide_border=true&background=0D1117&stroke=A855F7&ring=A855F7&fire=FF6B6B&currStreakLabel=A855F7)](https://git.io/streak-stats)
 
 </div>
 
@@ -107,7 +107,7 @@ mantra: "Design is not just what it looks like — it's how it works."
 
 <div align="center">
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=mannajebinm&theme=onestar&no-frame=true&column=6&margin-w=10&margin-h=10)](https://github.com/ryo-ma/github-profile-trophy)
+[![trophy](https://github-profile-trophy.vercel.app/?username=mannajebin&theme=onestar&no-frame=true&column=6&margin-w=10&margin-h=10)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
@@ -117,7 +117,7 @@ mantra: "Design is not just what it looks like — it's how it works."
 
 <div align="center">
 
-[![Manna's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=mannajebinm&bg_color=0D1117&color=A855F7&line=A855F7&point=FFFFFF&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Manna's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=mannajebin&bg_color=0D1117&color=A855F7&line=A855F7&point=FFFFFF&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 </div>
 
@@ -127,8 +127,8 @@ mantra: "Design is not just what it looks like — it's how it works."
 
 <div align="center">
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=mannajebinm&repo=brand-portfolio&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=A855F7&text_color=ffffff)](https://github.com/mannajebinm)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=mannajebinm&repo=motion-works&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=A855F7&text_color=ffffff)](https://github.com/mannajebinm)
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=mannajebin&repo=brand-portfolio&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=A855F7&text_color=ffffff)](https://github.com/mannajebin)
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=mannajebin&repo=motion-works&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=A855F7&text_color=ffffff)](https://github.com/mannajebin)
 
 </div>
 
